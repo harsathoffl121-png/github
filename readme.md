@@ -20,4 +20,4 @@ This is a simple Personal Portfolio Website developed
 ## Author
 harsath
 ## Status
-Project Completed Successfully
+Project Completed.
